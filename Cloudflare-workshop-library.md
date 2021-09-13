@@ -18,8 +18,8 @@ Value - 0 is off, 1 is the value set by max_brightness. It's not called brightne
 A class for smoothing analog readings.  
 Create instaces with `digitalSmoothing sm1;`. sm1 is can be any name.  
 Smooth readings with: 
-'raw1 = analogRead(A0);'  
-'smoothedPot1 = sm1.smooth(raw1);'  
+`raw1 = analogRead(A0);`  
+`smoothedPot1 = sm1.smooth(raw1);`  
 
 ### fscale:  
 Map is a useful function but only works with integers. fscale works with floats and can apply a exponential or logarithmic curve to the output.    
