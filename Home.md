@@ -1,1 +1,30 @@
-Welcome to the Cloudflare-Workshop wiki!
+## Couldflare Arduino workshop  
+  
+### Teensy 3.2 pins  
+![]((https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)  
+  
+### Kit contents:  
+The notes will cover what these parts look like and do.  
+  
+Round tactile button - 4	
+1/8" jack - 1	
+Potentiometers - 4	
+6" wires - 3	
+		
+Photocell - 2	
+Small Green LED - 2
+Small Orange LED - 2
+220uF capacitor - 1	
+2.2uF capacitor - 1	
+10k resistor - 5	
+220 resistor - 5	
+		
+.5" Green jumpers - 10
+Jumper kit - 1	
+Breadboard - 1	
+Teensy 3.2 - 1
+
+LED matrix - 1
+pin to socket jumpers - 3
+	
+Copper tape - 10"	
