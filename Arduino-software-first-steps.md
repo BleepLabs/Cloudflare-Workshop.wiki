@@ -8,9 +8,9 @@ For OSX use "[OS software](https://www.pjrc.com/teensy/td_153/Teensyduino_MacOS_
 1. Download [this](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip) and [this](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Cloudflare-Workshop/tree/main/Code/cloudflare_workshop_library) library. Install them by going to "Sketch > Include Library > Install >. ZIP library" for each. 
 1. Download [this](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Cloudflare-Workshop/tree/main/Code/test1) code and open it.  
 1. Plug the teensy up to your computer with a micro USB cable. The device has a tiny orange LED on the side opposite the USB jack that will blink when you plug it in. Your computer might also install some things which is fine.   
+![](https://raw.githubusercontent.com/BleepLabs/Cloudflare-Workshop/main/Docs/USB-in-teensy.jpg)    
 1. Upload the code by going to "Sketch > Upload"  
 The Arduino IDE will do some work then the Teensyduino window will pop up. It should automatically upload the code. If Arduino or the Teensyduino window says this didn’t happen, press the small white button on the Teensy.    
 ![Teensyduino window](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/teensyduino%20window.jpg?raw=true)   
-The Teensyduino window    
 Once uploaded the light will blink differently from before. You can change the two variables at the top of the code to alter the blinking.    
 If you have any errors, email them to me so we can get you up and running. drbleep@bleeplabs.com.   
