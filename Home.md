@@ -1,7 +1,7 @@
 ## Couldflare Arduino workshop  
   
 ### Teensy 3.2 pins  
-![]((https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)  
+![](https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)  
   
 ### Kit contents:  
 The notes will cover what these parts look like and do.  
