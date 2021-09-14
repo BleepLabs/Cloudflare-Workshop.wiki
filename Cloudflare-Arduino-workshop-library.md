@@ -1,4 +1,4 @@
-This was a quick library I threw together so all all the extra functions we'd need would be in one place.   
+[This library](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Cloudflare-Workshop/tree/main/Code/cloudflare_arduino_workshop_library)  puts all the extra functions we'll need for the workshops in one place.  
 The only other library you need to install is [WS2812 serial](https://github.com/PaulStoffregen/WS2812Serial) ([zip file](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip)).  
     
 ### LED functions:    
