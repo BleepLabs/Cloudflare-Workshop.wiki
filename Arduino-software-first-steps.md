@@ -14,7 +14,9 @@ The Arduino IDE will do some work then the Teensyduino window will pop up. It sh
 ![Teensyduino window](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/teensyduino%20window.jpg?raw=true)   
 Once uploaded the light will blink differently from before. You can change the two variables at the top of the code to alter the blinking.    
   
-Once of the most common issues that occurs after everything is installed is that the Teensy isn't showing up in the port list. There a few things to try if this happens:   
+***
+
+One of the most common issues that occurs after everything is installed is that the Teensy isn't showing up in the port list. There a few things to try if this happens:   
 * Try a different USB port  
 * Use it without a hub if possible. USB C hubs on new macs seem to have this issue a lot. Try moving the hub to a new port.  
 * Try a new USB cable, even if you're sure that it's good. I've had people tell me a cable works on one device but not another.    
