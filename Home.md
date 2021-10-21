@@ -1,11 +1,13 @@
 ## Couldflare Arduino workshop  
   
    
-### [Arduino software first steps](https://github.com/BleepLabs/Cloudflare-Workshop/wiki/Arduino-software-first-steps)      
-
-### [Workshop library](https://github.com/BleepLabs/Cloudflare-Workshop/wiki/Cloudflare-Arduino-workshop-library)     
-  
-### [Code for class 1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Cloudflare-Workshop/tree/main/Code)    
+[Arduino software first steps](https://github.com/BleepLabs/Cloudflare-Workshop/wiki/Arduino-software-first-steps)      
+   
+[Workshop library](https://github.com/BleepLabs/Cloudflare-Workshop/wiki/Cloudflare-Arduino-workshop-library)     
+     
+[Code for class 1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Cloudflare-Workshop/tree/main/Code)    
+   
+[Notes for Class 1](https://github.com/BleepLabs/Cloudflare-Workshop/blob/main/Docs/Arduino_workshop_Breadboard%20setups%201-4.pdf)   
       
 ### Teensy 3.2 pins  
 ![](https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)  
