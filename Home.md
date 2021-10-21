@@ -1,5 +1,12 @@
 ## Couldflare Arduino workshop  
   
+   
+### [Arduino software first steps](https://github.com/BleepLabs/Cloudflare-Workshop/wiki/Arduino-software-first-steps)      
+
+### [Workshop library](https://github.com/BleepLabs/Cloudflare-Workshop/wiki/Cloudflare-Arduino-workshop-library)    
+  
+
+      
 ### Teensy 3.2 pins  
 ![](https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)  
   
