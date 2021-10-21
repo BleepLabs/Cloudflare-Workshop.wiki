@@ -8,6 +8,8 @@
 [Code for class 1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Cloudflare-Workshop/tree/main/Code)    
    
 [Notes for Class 1](https://github.com/BleepLabs/Cloudflare-Workshop/blob/main/Docs/Arduino_workshop_Breadboard%20setups%201-4.pdf)   
+
+[The "Bleep wiki"](https://github.com/BleepLabs/Bleep-wiki/wiki) Lots of info on software, hardware, synths and more from all of my classes.  
       
 ### Teensy 3.2 pins  
 ![](https://raw.githubusercontent.com/BleepLabs/dadageek-June_21/main/Extras/teensy32_pins.png)  
