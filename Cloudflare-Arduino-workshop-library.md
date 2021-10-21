@@ -22,12 +22,12 @@ Smooth readings with:
 `smoothedPot1 = sm1.smooth(raw1);`  
 
 ### fscale:  
-Map is a useful function but only works with integers. fscale works with floats and can apply a exponential or logarithmic curve to the output.    
+fscale is an a more featureful version of [map](https://www.arduino.cc/reference/en/language/functions/math/map/) that can apply a exponential or logarithmic curve to the output.    
 `fscale( inputValue, originalMin, originalMax, newBegin, newEnd, curve)`  
 All inputs are floats. Shape is -1.0 for exponential, 0 for linear, 1.0 for log   
+    
    
-
-Am example incorporating all of this can be seen here. 
+[Here's an example](https://github.com/BleepLabs/Cloudflare-Workshop/blob/main/Code/cloudflare_ardunio_library_example/cloudflare_ardunio_library_example.ino) incorporating all of these functions.  
    
 
 
