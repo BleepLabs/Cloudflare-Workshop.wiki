@@ -2,15 +2,15 @@
 The only other library you need to install is [WS2812 serial](https://github.com/PaulStoffregen/WS2812Serial) ([zip file](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip)).  
     
 ### LED functions:    
-`ledGrid.begin()' must be done in `setup()` to start the LED library.   
+`ledGrid.begin()` must be done in `setup()` to start the LED library.   
     
 `set_pixel_HSV(led to change, hue,saturation,value aka brightness)`
 LED to change is 0-63. All other are 0.0 to 1.0. If you give a value over 1.0 it will wrap around.   
 Hue - 0 is red, then through the ROYGBIV to 1.0 as red again.  
 Saturation - 0 is fully white, 1 is ful color.  
-Value - 0 is off, 1 is the value set by max_brightness. It's not called brightness since, unlike in photoshop, we're going from black to fully lit up.   
-  
-`#define max_brightness X` Optional. Default is 0.1. Setes the max brightness level. 1.0 is crazy bright. Set this in the initilization secdion after `#include <cloudflare_workshop.h>` 
+Value - 0 is off, 1 is a comfortable brightness. 10 is maximum brightness.  
+It's not called brightness since, unlike in photoshop, we're going from black to fully lit up.   
+
   
 `ledGrid.show()` Send the data loaded with `set_pixel_HSV` to the LED array. Sould only be done at a desired "frame rate", not just in the bottom of the loop as fast as possible.  
   
